@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tea-house</title>
+
+    <!-- tailwind css connection script -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- google font  Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- font awosam icon  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <style>
+      * {
+        font-family: "Manrope", sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Banner section  -->
+    <section
+      class="grid grid-cols-1 md:grid-cols-2 container max-w-[1200px] mx-auto"
+    >
+      <div class="banner-left space-y-[30px]">
+        <h1 class="text-[80px] font-bold">
+          It's good <br />tea time at The <br />Tea House
+        </h1>
+        <p class="text-[#777777]">
+          Tea and Botanical Solutions Supplier Give Optimum <br />
+          Satisfaction To Your Taste Buds.
+        </p>
+        <button
+          class="px-5 py-5 text-white bg-red-500 font-semibold rounded-3xl bg-linear-65 from-[#ff0000] to-[#ff8938]"
+        >
+          Explore More
+          <i class="fa-solid fa-arrow-right-long -rotate-45 mx-0.5 my-0.5"></i>
+        </button>
+      </div>
+      <div class="banner-right flex justify-end items-end relative">
+        <img src="/images/banner.png" alt="" />
+        <div
+          class="flex justify-center items-center bg-white rounded-xl shadow-2xl gap-2 w-[220px] absolute bottom-[20px] left-[150px]"
+        >
+          <img src="/images/star_icon.png" alt="" />
+          <div>
+            <h2 class="font-bold text-2xl">5.00</h2>
+            <p class="text-[#777777]">Trust PilotRatings</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured section  -->
+    <section class="container max-w-[1200px] m-auto">
+      <div class="text-center">
+        <h2 class="text-2xl font-bold mb-[20px]">Our Featured Products</h2>
+        <p class="text-[#777777]">
+          There are many variations of passages of Lorem Ipsum available, but
+          the majority have suffered alteration in some form, by injected
+          humour, or randomised words which don't look even slightly believable.
+        </p>
+      </div>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mt-[50px]"
+      >
+        <div
+          class="bg-linear-to-b from-[#f4f4f4] to-[#43af4b33] rounded-2xl text-center"
+        >
+          <img
+            src="/images/tea-1.png"
+            alt=""
+            class="mx-auto mb-[30px] mt-[30px]"
+          />
+          <h2>Milk Tea</h2>
+          <p>Creamer could be replaced by fresh milk</p>
+        </div>
+        <div
+          class="bg-linear-to-b from-[#f4f4f4] to-[#43af4b33] rounded-2xl text-center"
+        >
+          <img
+            src="/images/tea-2.png"
+            alt=""
+            class="mx-auto mb-[30px] mt-[30px]"
+          />
+          <h2>Milk Tea</h2>
+          <p>Creamer could be replaced by fresh milk</p>
+        </div>
+        <div
+          class="bg-linear-to-b from-[#f4f4f4] to-[#43af4b33] rounded-2xl text-center"
+        >
+          <img
+            src="/images/tea-3.png"
+            alt=""
+            class="mx-auto mb-[30px] mt-[30px]"
+          />
+          <h2>Milk Tea</h2>
+          <p>Creamer could be replaced by fresh milk</p>
+        </div>
+        <div
+          class="bg-linear-to-b from-[#f4f4f4] to-[#43af4b33] rounded-2xl text-center"
+        >
+          <img
+            src="/images/tea-4.png"
+            alt=""
+            class="mx-auto mb-[30px] mt-[30px]"
+          />
+          <h2>Milk Tea</h2>
+          <p>Creamer could be replaced by fresh milk</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Great tea section  -->
+    <section
+      class="container max-w-[1200px] mx-auto grid grid grid-cols-1 md:grid-cols-2 mt-[160px] gap-[52px] mb-[130px]"
+    >
+      <!-- div left -->
+      <div class="grid grid-cols-1 md:grid-cols-2 md:grid-rows-3 gap-[30px]">
+        <div
+          class="rounded-[10px] bg-linear-to-r from-[#ff0000] to-[#ff8938] opacity-10"
+        ></div>
+        <div
+          class="rounded-[10px] row-span-2 flex justify-center items-center bg-[#e6a6231a]"
+        >
+          <img src="/images/fresh-1.png" alt="" />
+        </div>
+        <div
+          class="rounded-[10px] row-span-2 flex justify-center items-center bg-[#5776391a]"
+        >
+          <img src="/images/fresh-2.png" alt="" />
+        </div>
+        <div
+          class="rounded-[10px] bg-linear-to-r from-[#d9d9d9] to-[#ffffff]"
+        ></div>
+      </div>
+      <!-- div right -->
+      <div>
+        <h2 class="text-[45px] font-bold mb-[20px]">
+          Great Tea, Freshly <br />
+          Presented
+        </h2>
+        <p class="text-[#777777] mb-[30px]">
+          The meaning of gong cha is chanese is to provide the best tea to
+          emperor <br />
+          from all possessions . It represents the highest quality and self
+          expectation. <br />
+          Establishing in 2006, Gong cha had been deeply appreciated by its
+          custoers <br />because of good words of mouth and unique customized
+          service orginated <br />
+          from Taiwan.
+        </p>
+        <h3 class="text-2xl font-bold mb-[10px]">Unique Taste</h3>
+        <p class="text-[#777777] mb-[20px]">
+          A Unique and different style from other teapots gives a
+          <br />luxurious and minimalist impression
+        </p>
+        <h3 class="text-2xl font-bold mb-[10px]">Premium Quality</h3>
+        <p class="text-[#777777]">
+          Premium Quality that makes tea more elegant and more <br />
+          durable when you use it.
+        </p>
+      </div>
+    </section>
+
+    <!-- Super Clients -->
+    <section class="grid grid-cols-2">
+      <!-- div left  -->
+      <div class="">
+        <h2 class="font-bold text-[45px] mb-[20px]">
+          Meet Our Super <br />
+          Clients
+        </h2>
+        <p class="font-semibold text-[16px] mb-[30px]">
+          There are many variations of passages of Lorem Ipsum <br />
+          available, but the majority have suffered alteration in some <br />
+          form, by injected humour, or randomised words which don't <br />
+          look even slightly believable.
+        </p>
+        <button
+          class="w-[139px] h-[56px] rounded-[8px] bg-gradient-to-r from-orange-500 to-red-500 bg-clip-text text-transparent font-bold border border-amber-300"
+        >
+          Show All
+        </button>
+        <div>
+          <img src="/images/bg_cup.png" alt="" />
+        </div>
+      </div>
+      <!-- div right  -->
+      <div></div>
+    </section>
+  </body>
+</html>
